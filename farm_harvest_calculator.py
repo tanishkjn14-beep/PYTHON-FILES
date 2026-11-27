@@ -1,8 +1,10 @@
-field1 = input("field1 harvest in kg ")
-field2 = input("field2 harvest in kg ")
-field3 = input("field3 harvest in kg ")
-field4 = input("field4 harvest in kg ")
-field5 = input("field5 harvest in kg ")
+field1 = int(input("field1 harvest in kg "))
+field2 = int(input("field2 harvest in kg "))
+field3 = int(input("field3 harvest in kg "))
+field4 = int(input("field4 harvest in kg "))
+field5 = int(input("field5 harvest in kg "))
+last_year = int(input("last year total harvest in kg "))
+
 
 total = field1 + field2 + field3 + field4 + field5
 average = total / 5
@@ -20,7 +22,7 @@ leftover = total % 25
 print("Full bags packed :", bags)
 print("leftover grain  :", leftover, "kg")
 
-last_year = 500
+
 print("better than last year?  :", total > last_year)
 print("same as last year?      :", total == last_year)
 print("at least as good?       :", total >= last_year)
