@@ -3,7 +3,7 @@ field2 = int(input("field2 harvest in kg "))
 field3 = int(input("field3 harvest in kg "))
 field4 = int(input("field4 harvest in kg "))
 field5 = int(input("field5 harvest in kg "))
-last_year = int(input("last year total harvest in kg "))
+last_year = int(input("last year total harvest in kg ")) 
 
 
 total = field1 + field2 + field3 + field4 + field5
